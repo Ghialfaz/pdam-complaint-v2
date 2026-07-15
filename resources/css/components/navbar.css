@@ -1,0 +1,17 @@
+.navbar{
+
+    background:white;
+
+    height:72px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 2rem;
+
+    box-shadow:var(--shadow-sm);
+
+}

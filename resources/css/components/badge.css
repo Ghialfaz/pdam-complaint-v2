@@ -1,0 +1,45 @@
+.badge{
+
+    display:inline-block;
+
+    padding:.45rem .9rem;
+
+    border-radius:999px;
+
+    font-size:.8rem;
+
+    font-weight:600;
+
+}
+
+.badge-baru{
+
+    background:#FEF3C7;
+
+    color:#92400E;
+
+}
+
+.badge-diproses{
+
+    background:#DBEAFE;
+
+    color:#1D4ED8;
+
+}
+
+.badge-selesai{
+
+    background:#DCFCE7;
+
+    color:#166534;
+
+}
+
+.badge-ditutup{
+
+    background:#F3F4F6;
+
+    color:#374151;
+
+}

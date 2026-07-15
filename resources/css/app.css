@@ -1,0 +1,18 @@
+@import "./core/variables.css";
+@import "./core/reset.css";
+@import "./core/typography.css";
+@import "./core/utilities.css";
+@import "./core/animation.css";
+
+@import "./components/button.css";
+@import "./components/form.css";
+@import "./components/card.css";
+@import "./components/badge.css";
+@import "./components/alert.css";
+@import "./components/table.css";
+@import "./components/modal.css";
+@import "./components/navbar.css";
+
+@import "./pages/auth.css";
+@import "./pages/admin.css";
+@import "./pages/pelanggan.css";

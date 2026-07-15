@@ -1,0 +1,269 @@
+.auth-page{
+
+    position:relative;
+
+    min-height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:2rem;
+
+    background:
+    linear-gradient(
+        135deg,
+        #FFFDF8,
+        #F4F7FB
+    );
+
+}
+.auth-page::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:650px;
+    height:650px;
+
+    background:
+
+    radial-gradient(
+
+        circle,
+
+        rgba(245,158,11,.20),
+
+        transparent 70%
+
+    );
+
+    top:-200px;
+
+    left:-150px;
+
+    border-radius:50%;
+
+}
+.auth-page::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    background:
+
+    radial-gradient(
+
+        circle,
+
+        rgba(217,119,6,.15),
+
+        transparent 70%
+
+    );
+
+    bottom:-200px;
+
+    right:-120px;
+
+    border-radius:50%;
+
+}
+.auth-wrapper{
+
+    width:100%;
+
+    max-width:1200px;
+
+    display:grid;
+
+    grid-template-columns:1fr 450px;
+
+    align-items:center;
+
+    gap:5rem;
+
+    position:relative;
+
+    z-index:2;
+
+}
+.auth-hero h1{
+
+    font-size:3rem;
+
+    line-height:1.2;
+
+    margin-bottom:1rem;
+
+}
+
+.auth-hero p{
+
+    max-width:520px;
+
+    font-size:1.05rem;
+
+}
+.brand{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+    margin-bottom:2rem;
+
+}
+
+.brand-logo{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        var(--color-primary),
+
+        var(--color-primary-dark)
+
+    );
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:white;
+
+    font-size:1.7rem;
+
+    font-weight:bold;
+
+}
+.auth-card{
+
+    background:
+
+    rgba(255,255,255,.92);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.6);
+
+    border-radius:30px;
+
+    padding:3rem;
+
+    box-shadow:
+
+    0 30px 80px rgba(0,0,0,.10);
+
+}
+.hero-tag{
+
+    display:inline-block;
+
+    padding:.5rem 1rem;
+
+    margin-bottom:1.5rem;
+
+    border-radius:999px;
+
+    background:#fff3cd;
+
+    color:#a16207;
+
+    font-weight:600;
+
+}
+
+.hero-feature{
+
+    margin-top:3rem;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1.2rem;
+
+}
+
+.feature-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+}
+
+.feature-icon{
+
+    width:54px;
+
+    height:54px;
+
+    border-radius:16px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:1.4rem;
+
+    background:white;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.feature-item strong{
+
+    display:block;
+
+    margin-bottom:.25rem;
+
+}
+
+.feature-item small{
+
+    color:#6b7280;
+
+}
+@media(max-width:900px){
+    .auth-wrapper{
+    grid-template-columns:1fr;
+    }
+    .auth-hero{
+    display:none;
+    }
+    .auth-card{
+    padding:2rem;
+    }
+
+}
+
